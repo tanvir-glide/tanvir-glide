@@ -1,13 +1,24 @@
-Hi! I'm Tanvir
-=================================================================================================================================
+# Tanbirul Islam
 
-CS Student | DevOps & Linux Enthusiast
---------------------------------------
+Backend or DevOps engineer. Based in Dhaka, Bangladesh.
 
-I love to learn by building things. I run a NixOS home server with self-hosted services and automate server hardening with Ansible. Interested in DevOps, Linux system administration and infrastructure security.
+<a href="https://github.com/tanvir-glide">GitHub</a>
 
-*   🌍  I'm based in Dhaka, Bangladesh
-*   ✉️  You can contact me at [tanbirulislamjj@gmail.com](mailto:tanbirulislamjj@gmail.com)
-*   🚀  I'm currently working on [DriftGuard](http://github.com/tanvir-glide/DriftGuard)
-*   🧠  I'm currently learning Go, Docker, and CI/CD
-*   👥  I'm looking to collaborate on Linux, DevOps, self-hosted infrastructure projects
+## Now
+
+Right now I'm working on **[terraform-linux-baseline](https://github.com/tanvir-glide/terraform-linux-baseline)**: Terraform + [Ansible Linux baseline](https://github.com/tanvir-glide/ansible-linux-baseline) on Podman containers and libvirt/KVM VMs.
+
+## Selected work
+
+<table>
+<thead><tr><th align="left">Project</th><th align="left">What it does</th><th align="left">Stack</th><th align="right">Stars</th></tr></thead>
+<tbody>
+<tr><td align="left"><a href="https://github.com/tanvir-glide/ansible-linux-baseline">ansible-linux-baseline</a></td><td align="left">Ansible playbook for a minimal, hardened Ubuntu/Rocky server</td><td align="left">YAML</td><td align="right">1</td></tr>
+<tr><td align="left"><a href="https://github.com/tanvir-glide/terraform-linux-baseline">terraform-linux-baseline</a></td><td align="left">Terraform + Ansible Linux baseline on Podman containers and libvirt/KVM VMs</td><td align="left">HCL</td><td align="right">0</td></tr>
+<tr><td align="left"><a href="https://github.com/tanvir-glide/nixos-homelab">nixos-homelab</a></td><td align="left">Simple NixOS config to spin up a server with docker services</td><td align="left">Nix</td><td align="right">0</td></tr>
+</tbody>
+</table>
+
+## Stack
+
+Go, Nix, YAML, HTML, JavaScript, NodeJS.
