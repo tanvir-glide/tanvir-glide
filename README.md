@@ -22,4 +22,4 @@ Right now I'm working on **[terraform-linux-baseline](https://github.com/tanvir-
 
 ## Stack
 
-Go, Nix, YAML, HTML, JavaScript, NodeJS.
+Go, Nix, HCL, YAML, HTML, JavaScript, NodeJS.
