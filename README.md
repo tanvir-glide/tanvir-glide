@@ -2,8 +2,6 @@
 
 Backend & Linux/DevOps Engineer. Based in Dhaka, Bangladesh.
 
-<a href="https://github.com/tanvir-glide">GitHub</a>
-
 ## Now
 
 Right now I'm working on **[terraform-linux-baseline](https://github.com/tanvir-glide/terraform-linux-baseline)**: Terraform + [Ansible Linux baseline](https://github.com/tanvir-glide/ansible-linux-baseline) on Podman containers and libvirt/KVM VMs.
