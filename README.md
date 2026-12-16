@@ -20,4 +20,6 @@ Right now I'm working on **[terraform-linux-baseline](https://github.com/tanvir-
 
 ## Stack
 
-Go, Nix, HCL, YAML
+### Tech Stack
+
+[![Tech Stack](https://skillicons.dev/icons?i=go,bash,nix,terraform,ansible,docker,redhat,debian,ubuntu,githubactions,git&theme=dark)](https://skillicons.dev)
