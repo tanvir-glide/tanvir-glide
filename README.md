@@ -1,6 +1,6 @@
 # Tanbirul Islam
 
-Backend or DevOps engineer. Based in Dhaka, Bangladesh.
+Backend & Linux/DevOps Engineer. Based in Dhaka, Bangladesh.
 
 <a href="https://github.com/tanvir-glide">GitHub</a>
 
