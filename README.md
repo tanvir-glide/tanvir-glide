@@ -4,7 +4,7 @@ Backend & Linux/DevOps Engineer. Based in Dhaka, Bangladesh.
 
 ## Now
 
-Right now I'm working on **[terraform-linux-baseline](https://github.com/tanvir-glide/terraform-linux-baseline)**: Terraform + [Ansible Linux baseline](https://github.com/tanvir-glide/ansible-linux-baseline) on Podman containers and libvirt/KVM VMs.
+Right now I'm working on **[drift-guard](https://github.com/tanvir-glide/drift-guard)**: a background daemon written in Go find configuration changes on Linux servers and restore or apply the set state.
 
 ## Selected work
 
@@ -19,7 +19,5 @@ Right now I'm working on **[terraform-linux-baseline](https://github.com/tanvir-
 </table>
 
 ## Stack
-
-### Tech Stack
 
 [![Tech Stack](https://skillicons.dev/icons?i=go,bash,nix,terraform,ansible,docker,redhat,debian,ubuntu,githubactions,git&theme=dark)](https://skillicons.dev)
