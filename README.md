@@ -18,6 +18,15 @@ Right now I'm working on **[drift-guard](https://github.com/tanvir-glide/drift-g
 </tbody>
 </table>
 
+## Pull requests
+
+<table>
+<thead><tr><th align="left">Repository</th><th align="left">Pull request</th><th align="left">Status</th></tr></thead>
+<tbody>
+<tr><td align="left"><a href="https://github.com/gothamor/gta-vcs-recomp">gothamor/gta-vcs-recomp</a></td><td align="left"><a href="https://github.com/gothamor/gta-vcs-recomp/pull/186">macOS: build FFmpeg in its source folder</a> - fixed the macOS build failing when the install path contains a space</td><td align="left">Open</td></tr>
+</tbody>
+</table>
+
 ## Stack
 
 [![Tech Stack](https://skillicons.dev/icons?i=go,bash,nix,terraform,ansible,docker,redhat,debian,ubuntu,githubactions,git&theme=dark)](https://skillicons.dev)
