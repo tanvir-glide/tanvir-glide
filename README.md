@@ -23,6 +23,7 @@ Right now I'm working on **[drift-guard](https://github.com/tanvir-glide/drift-g
 <table>
 <thead><tr><th align="left">Repository</th><th align="left">Pull request</th><th align="left">Status</th></tr></thead>
 <tbody>
+<tr><td align="left"><a href="https://github.com/VRonGitHub/RustCord">VRonGitHub/RustCord</a></td><td align="left"><a href="https://github.com/VRonGitHub/RustCord/pull/559">Built macOS releases with the newer SDK</a></td><td align="left">Open</td></tr>
 <tr><td align="left"><a href="https://github.com/gothamor/gta-vcs-recomp">gothamor/gta-vcs-recomp</a></td><td align="left"><a href="https://github.com/gothamor/gta-vcs-recomp/pull/186">macOS: build FFmpeg in its source folder</a> - fixed the macOS build failing when the install path contains a space</td><td align="left">Open</td></tr>
 <tr><td align="left"><a href="https://github.com/papand7/XboxXBERecomp">papand7/XboxXBERecomp</a></td><td align="left"><a href="https://github.com/papand7/XboxXBERecomp/pull/3">macOS: make the Vulkan surface on the main thread</a> - traced the macOS 27 black window to the Vulkan surface being made off the main thread; closed as a duplicate of <a href="https://github.com/papand7/XboxXBERecomp/pull/2">#2</a>, where the same fix is up with my verification on real hardware</td><td align="left">Closed</td></tr>
 </tbody>
